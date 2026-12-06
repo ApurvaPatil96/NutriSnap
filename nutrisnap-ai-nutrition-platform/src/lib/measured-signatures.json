@@ -1,0 +1,314 @@
+{
+  "banana": {
+    "colors": [
+      [
+        248,
+        202,
+        1
+      ],
+      [
+        247,
+        194,
+        54
+      ],
+      [
+        208,
+        145,
+        10
+      ]
+    ],
+    "saturation": 0.985,
+    "brightness": 0.961,
+    "texture": 0.091,
+    "diversity": 0.333,
+    "samples": 1
+  },
+  "watermelon": {
+    "colors": [
+      [
+        106,
+        53,
+        45
+      ],
+      [
+        191,
+        58,
+        55
+      ],
+      [
+        113,
+        122,
+        122
+      ]
+    ],
+    "saturation": 0.611,
+    "brightness": 0.577,
+    "texture": 0.277,
+    "diversity": 0.333,
+    "samples": 1
+  },
+  "salad": {
+    "colors": [
+      [
+        102,
+        91,
+        33
+      ],
+      [
+        161,
+        108,
+        37
+      ],
+      [
+        186,
+        100,
+        49
+      ]
+    ],
+    "saturation": 0.709,
+    "brightness": 0.599,
+    "texture": 0.654,
+    "diversity": 0.917,
+    "samples": 4
+  },
+  "burger": {
+    "colors": [
+      [
+        168,
+        109,
+        49
+      ],
+      [
+        168,
+        112,
+        54
+      ],
+      [
+        99,
+        73,
+        40
+      ]
+    ],
+    "saturation": 0.653,
+    "brightness": 0.626,
+    "texture": 0.45,
+    "diversity": 0.667,
+    "samples": 4
+  },
+  "pizza": {
+    "colors": [
+      [
+        176,
+        124,
+        61
+      ],
+      [
+        191,
+        121,
+        61
+      ],
+      [
+        96,
+        49,
+        27
+      ]
+    ],
+    "saturation": 0.663,
+    "brightness": 0.652,
+    "texture": 0.685,
+    "diversity": 0.667,
+    "samples": 3
+  },
+  "coffee": {
+    "colors": [
+      [
+        142,
+        112,
+        86
+      ],
+      [
+        134,
+        109,
+        82
+      ],
+      [
+        144,
+        124,
+        99
+      ]
+    ],
+    "saturation": 0.396,
+    "brightness": 0.554,
+    "texture": 0.281,
+    "diversity": 0.333,
+    "samples": 3
+  },
+  "cake": {
+    "colors": [
+      [
+        146,
+        90,
+        55
+      ],
+      [
+        118,
+        74,
+        59
+      ],
+      [
+        177,
+        128,
+        102
+      ]
+    ],
+    "saturation": 0.515,
+    "brightness": 0.623,
+    "texture": 0.539,
+    "diversity": 0.444,
+    "samples": 3
+  },
+  "ice-cream": {
+    "colors": [
+      [
+        114,
+        83,
+        60
+      ],
+      [
+        140,
+        90,
+        49
+      ],
+      [
+        134,
+        110,
+        83
+      ]
+    ],
+    "saturation": 0.506,
+    "brightness": 0.501,
+    "texture": 0.523,
+    "diversity": 0.667,
+    "samples": 3
+  },
+  "biryani": {
+    "colors": [
+      [
+        143,
+        107,
+        73
+      ],
+      [
+        179,
+        137,
+        63
+      ],
+      [
+        136,
+        132,
+        117
+      ]
+    ],
+    "saturation": 0.558,
+    "brightness": 0.588,
+    "texture": 0.367,
+    "diversity": 0.833,
+    "samples": 2
+  },
+  "smoothie": {
+    "colors": [
+      [
+        186,
+        145,
+        79
+      ],
+      [
+        151,
+        94,
+        59
+      ],
+      [
+        211,
+        191,
+        131
+      ]
+    ],
+    "saturation": 0.534,
+    "brightness": 0.661,
+    "texture": 0.727,
+    "diversity": 0.667,
+    "samples": 1
+  },
+  "oatmeal": {
+    "colors": [
+      [
+        168,
+        131,
+        106
+      ],
+      [
+        81,
+        65,
+        66
+      ],
+      [
+        179,
+        59,
+        42
+      ]
+    ],
+    "saturation": 0.478,
+    "brightness": 0.574,
+    "texture": 0.527,
+    "diversity": 0.667,
+    "samples": 1
+  },
+  "cookies": {
+    "colors": [
+      [
+        156,
+        121,
+        93
+      ],
+      [
+        122,
+        81,
+        52
+      ],
+      [
+        77,
+        44,
+        27
+      ]
+    ],
+    "saturation": 0.469,
+    "brightness": 0.543,
+    "texture": 0.778,
+    "diversity": 0.667,
+    "samples": 1
+  },
+  "curry": {
+    "colors": [
+      [
+        137,
+        114,
+        83
+      ],
+      [
+        149,
+        110,
+        37
+      ],
+      [
+        111,
+        86,
+        70
+      ]
+    ],
+    "saturation": 0.616,
+    "brightness": 0.576,
+    "texture": 0.523,
+    "diversity": 0.833,
+    "samples": 2
+  }
+}
